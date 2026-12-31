@@ -20,7 +20,7 @@ checked against a standard test vector rather than against itself.
 
 ## Prerequisites
 
-Install a Rust toolchain that satisfies this repository's Rust 1.70+ policy,
+Install a Rust toolchain that satisfies this repository's Rust 1.85+ policy,
 then clone the project:
 
 ```bash

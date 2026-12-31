@@ -11,7 +11,7 @@ cargo build
 cargo test
 ```
 
-Requires Rust 1.70+ (2021 edition).
+Requires Rust 1.85+ (2021 edition).
 
 ## Making Changes
 
